@@ -55,7 +55,7 @@
     $("portfolio-links").innerHTML = `<div class="plinks">${C.portfolioLinks.map(x => `
       <div class="plink">
         <div class="plink__main">
-          <div class="plink__title">${esc(x.title)}${x.sub ? `<span class="plink__sub">${esc(x.sub)}</span>` : ""}</div>
+          <div class="plink__title">${esc(x.title)}${x.mark ? `<span class="plink__mark">${badge(x.mark, "default")}</span>` : ""}${x.sub ? `<span class="plink__sub">${esc(x.sub)}</span>` : ""}</div>
           <div class="plink__kw">${(x.keywords || []).map(k => badge(k, "secondary")).join("")}</div>
         </div>
         <div class="plink__actions">${(x.links || []).map(l => `<a class="btn btn--outline btn--sm" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("")}</div>
