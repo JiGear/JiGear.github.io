@@ -38,7 +38,7 @@
     <p class="hero__summary">${nl(p.summary)}</p>
     <div class="hero__links">
       ${p.siteUrl ? `<a class="btn btn--outline print-only" href="${esc(p.siteUrl)}">${esc(p.siteUrl.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>` : ""}
-      ${(p.links || []).map(l => `<a class="btn btn--outline" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("")}
+      ${(p.links || []).map(l => `<a class="btn btn--${l.primary ? "primary" : "outline"}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("")}
     </div>
     ${p.stats && p.stats.length ? `<div class="stats">${p.stats.map(s => `
       <div class="stat"><div class="stat__value">${esc(s.value)}</div><div class="stat__label">${esc(s.label)}</div></div>`).join("")}</div>` : ""}

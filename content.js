@@ -35,6 +35,7 @@ window.CONTENT = {
     stats: [],
     // 링크는 필요한 만큼 추가/삭제
     links: [
+      { label: "대표 포트폴리오 · Be a Boss", url: "https://jigear.github.io/docs/be-a-boss.pdf", primary: true },
       { label: "자기소개 PDF", url: "https://drive.google.com/file/d/104KmbUJs-jhNk161RAQKuLCys9VO66PB/view" },
       { label: "포트폴리오 드라이브", url: "https://drive.google.com/drive/folders/1hO8KYDuwGt16Fxy_00vRGnAI9WNi_qmj" }
     ]
@@ -58,8 +59,8 @@ window.CONTENT = {
       proof: [{ label: "클래스별 행동 · Be a Boss 22쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=22" }] },
     { name: "Excel · Google 시트", use: "스킬 피해와 효율을 수식으로 검증하고, 능력치와 전투 규칙을 표로 정의",
       proof: [{ label: "전투 검증 · 레나타", url: "https://docs.google.com/spreadsheets/d/15q8_woN2EcqzF4dQ7qeBu_snBtDfYMrm14K1-m-WWQM/edit?gid=150121501#gid=150121501" }, { label: "능력치 정의 · CloneCommander", url: "https://docs.google.com/spreadsheets/d/1AwAWNmZPzbs_AS8-BT2yNAVygNN7MRwh/edit?gid=1095580323#gid=1095580323" }] },
-    { name: "Claude · ChatGPT", use: "의도, 지금 상태, 바꿀 것, 확인할 것을 적은 요청서로 제작을 맡기고 직접 플레이로 확인",
-      proof: [{ label: "실제 요청서 요약 · Be a Boss 30쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=30" }] }
+    { name: "Claude · ChatGPT", use: "자동화 파이프라인 설계. 배정·제작·검토를 AI별로 나누고 직접 플레이로 확인",
+      proof: [{ label: "AI와 일하는 방식 · Be a Boss 30쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=30" }] }
   ],
 
   /* ---------- 포트폴리오 바로가기 (첫 화면 바로 아래) ---------- */
