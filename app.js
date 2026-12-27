@@ -34,7 +34,7 @@
         </div>
       </div>
     </div>
-    <p class="hero__headline">${esc(p.headline)}</p>
+    ${p.headline ? `<p class="hero__headline">${esc(p.headline)}</p>` : ""}
     <p class="hero__summary">${nl(p.summary)}</p>
     <div class="hero__links">
       ${p.siteUrl ? `<a class="btn btn--outline print-only" href="${esc(p.siteUrl)}">${esc(p.siteUrl.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>` : ""}
