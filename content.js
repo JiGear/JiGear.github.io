@@ -24,7 +24,7 @@ window.CONTENT = {
     avatar: "assets/photo.jpg",
     initials: "김",
     // 한 줄 소개: 첫 화면 가장 큰 문장
-    headline: "보스 레이드 17종과 출시 캐릭터 6종을 설계한 전투 기획자",
+    headline: "플레이어의 대응부터 설계하는 전투 기획자",
     // 그 아래 보조 문장
     summary:
       "라이브 서비스에서 내가 만든 콘텐츠에 유저가 반응하는 순간의 보람을 알게 됐고, 그 경험을 원동력 삼아 꾸준히 성장하고 있습니다.",
@@ -32,11 +32,7 @@ window.CONTENT = {
     // PDF로 출력할 때만 맨 위에 보이는 웹 경력기술서 주소
     siteUrl: "https://jigear.github.io/",
     // 첫 화면 숫자 타일. 4개가 가장 보기 좋습니다. 지우려면 줄을 삭제하세요.
-    stats: [
-      { value: "1년 9개월", label: "실무 경력" },
-      { value: "17종", label: "보스 레이드 설계" },
-      { value: "6종", label: "출시 캐릭터 설계" }
-    ],
+    stats: [],
     // 링크는 필요한 만큼 추가/삭제
     links: [
       { label: "자기소개 PDF", url: "https://drive.google.com/file/d/104KmbUJs-jhNk161RAQKuLCys9VO66PB/view" },
@@ -48,26 +44,26 @@ window.CONTENT = {
   timeline: [
     { period: "2023.12 – 2025.02", org: "Gamfs N", note: "Brown Dust 2 · 전투 기획" },
     { period: "2025.09 – 2026.03", org: "VOYAGER.INC", note: "Youkai / Iron & Incense · 몬스터·시스템 기획" },
-    { period: "2026.08 – 진행 중", org: "개인 프로젝트", note: "보스의 외출 · 1인 개발" }
+    { period: "2026.08 – 진행 중", org: "개인 프로젝트", note: "Be a Boss · 1인 개발" }
   ],
 
   /* ---------- 포트폴리오 바로가기 (첫 화면 바로 아래) ---------- */
   // 문서가 공개 링크로 열리는 포트폴리오만 적습니다. 설명은 키워드만 짧게.
   portfolioLinks: [
     {
-      title: "보스의 외출",
-      sub: "게임 개발 일지 · 28쪽",
-      keywords: ["출격과 던전 설계", "군단 소환 설계", "전투 검증"],
+      title: "Be a Boss",
+      sub: "게임 개발 일지 · 31쪽",
+      keywords: ["출격과 던전 설계", "군단 소환 설계", "타격감과 클래스별 행동"],
       links: [
-        { label: "개발 일지 · Canva", url: "https://www.canva.com/design/DAHcvetDYRI/kGEp7c8X_A0zFV3fPMxMmw/view" }
+        { label: "개발 일지 PDF", url: "https://jigear.github.io/docs/be-a-boss.pdf" }
       ]
     },
     {
       title: "집중의 맹수 '아르그린'",
-      sub: "보스 전투 기획서",
+      sub: "보스 전투 기획서 · 18쪽",
       keywords: ["보스 전투", "부위 강화", "BT 설계"],
       links: [
-        { label: "PDF", url: "https://drive.google.com/file/d/1IL0PEnvmQD00OGN4B8aN8TSGKBx2sTFk/view" }
+        { label: "PDF", url: "https://jigear.github.io/docs/argreen.pdf" }
       ]
     },
     {
@@ -278,22 +274,22 @@ window.CONTENT = {
   // links: 버튼 여러 개. [{ label: "버튼 글자", url: "주소" }, ...]
   personal: [
     {
-      name: "보스의 외출",
+      name: "Be a Boss",
       status: "진행 중 · 2026.08 –",
       // tags: 이름 바로 아래 뱃지로 표시되는 장르 키워드
-      tags: ["익스트랙션", "로그라이크", "던전 만들기"],
+      tags: ["액션", "익스트랙션", "던전 크래프팅"],
       genre: "2D 탑다운 액션 · 던전 설계 · 1인 개발",
       engine: "Unity 6",
       image: "",
-      thumb: "assets/necromancer-title.jpg",
-      thumbAlt: "보스의 외출 메인 메뉴 키아트",
+      thumb: "assets/be-a-boss-title.jpg",
+      thumbAlt: "Be a Boss 대표 그림",
       slogan: "남의 던전을 털어, 내 던전을 키운다.",
-      lead: "출격할 때는 언데드 군단을 이끌고 다른 던전을 공략합니다. 돌아오면 전리품으로 내 던전을 만들고, 마지막 방에서 보스가 되어 용사를 상대합니다.",
+      lead: "출격할 때는 언데드 군단을 이끌고 다른 던전을 공략합니다. 돌아오면 전리품으로 내 던전을 만들고, 마지막 방에서 보스로 직접 용사를 상대합니다.",
       points: [
         "**출격과 귀환** — 일반 방에서 전투력을 보완할지, 이벤트 방에서 설계도를 챙길지 선택합니다. 쓰러지면 안전 주머니 밖의 전리품을 잃기 때문에 중간 탈출 지점에서 계속 싸울지 판단해야 합니다.",
-        "**군단 소환** — 뼛조각을 써서 도감에 등록한 병사를 무작위로 소환합니다. 진혼석으로 원하는 병종이 나올 확률을 조절할 수 있습니다.",
-        "**직접 전투** — 군단과 함께 공격해 적에게 균열을 열고, 5초 안에 플레이어가 결정타를 맞히면 적이 잠시 행동을 멈춥니다.",
-        "**던전 설계** — 용사는 방 안의 수비대를 모두 쓰러뜨려야 다음 방으로 이동합니다. 목책과 함정으로 용사의 동선을 바꾸고, 전투 결과를 보고 다음 출격에서 구할 재료를 정합니다."
+        "**군단 소환** — 모은 재료로 도감에 등록한 병사를 무작위로 소환합니다. 확률을 높이는 보석으로 내 무기에 맞는 병사를 더 자주 뽑을 수 있습니다.",
+        "**직접 전투** — 군단과 함께 강한 적의 게이지를 채우면 균열이 나고, 5초 안에 내가 어떤 공격으로든 때리면 적이 멈춥니다. 군단이 있어도 내가 직접 싸울 이유를 만들었습니다.",
+        "**던전 설계** — 용사는 방 안의 수비대를 모두 쓰러뜨려야 다음 방으로 이동합니다. 목책으로 시간을 벌고 함정으로 발을 묶으며, 전투 결과를 보고 다음 출격에서 구할 재료를 정합니다."
       ]
     }
   ],
