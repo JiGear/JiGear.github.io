@@ -42,9 +42,24 @@ window.CONTENT = {
 
   /* ---------- 경력 요약 (첫 화면 타임라인) ---------- */
   timeline: [
-    { period: "2023.12 – 2025.02", org: "Gamfs N", note: "Brown Dust 2 · 전투 기획" },
-    { period: "2025.09 – 2026.03", org: "VOYAGER.INC", note: "Youkai / Iron & Incense · 몬스터·시스템 기획" },
-    { period: "2026.08 – 진행 중", org: "개인 프로젝트", note: "Be a Boss · 1인 개발" }
+    { period: "2023.12 – 2025.02", org: "Gamfs N", note: "Brown Dust 2 · 전투 기획",
+      did: ["보스 레이드 '마물추적자' 설계", "신규 캐릭터·코스튬 설계와 출시 전 밸런싱", "스토리·챌린지 전투 스테이지, 성장 시스템 기획"] },
+    { period: "2025.09 – 2026.03", org: "VOYAGER.INC", note: "Youkai / Iron & Incense · 몬스터·시스템 기획",
+      did: ["데모 메인 보스·중보스 설계", "QTE·그로기 전투 시스템 설계", "몬스터 설계와 배리에이션 정책 기획"] },
+    { period: "2026.08 – 진행 중", org: "개인 프로젝트", note: "Be a Boss · 1인 개발",
+      did: ["출격·군단 소환·던전 설계 시스템 기획", "타격감과 클래스별 적 행동 설계", "직접 플레이하며 의도와 다른 점 수정"] }
+  ],
+
+  /* ---------- 작업 스킬 (경력 요약 바로 아래). 도구와 그 도구로 한 일만 적습니다 ---------- */
+  tools: [
+    { name: "Unreal Engine 5", use: "VOYAGER에서 보스 행동을 Behavior Tree로 세팅하고, 반복 플레이로 체감을 조율",
+      proof: [{ label: "Behavior Tree 설계 · 아르그린 15쪽", url: "https://jigear.github.io/docs/argreen.pdf#page=15" }] },
+    { name: "Unity 6", use: "적이 거리·체력·동료를 보고 행동을 고르게 설계하고, 플레이하며 수정",
+      proof: [{ label: "클래스별 행동 · Be a Boss 22쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=22" }] },
+    { name: "Excel · Google 시트", use: "스킬 피해와 효율을 수식으로 검증하고, 능력치와 전투 규칙을 표로 정의",
+      proof: [{ label: "전투 검증 · 레나타", url: "https://docs.google.com/spreadsheets/d/15q8_woN2EcqzF4dQ7qeBu_snBtDfYMrm14K1-m-WWQM/edit?gid=150121501#gid=150121501" }, { label: "능력치 정의 · CloneCommander", url: "https://docs.google.com/spreadsheets/d/1AwAWNmZPzbs_AS8-BT2yNAVygNN7MRwh/edit?gid=1095580323#gid=1095580323" }] },
+    { name: "Claude · ChatGPT", use: "의도, 지금 상태, 바꿀 것, 확인할 것을 적은 요청서로 제작을 맡기고 직접 플레이로 확인",
+      proof: [{ label: "실제 요청서 요약 · Be a Boss 30쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=30" }] }
   ],
 
   /* ---------- 포트폴리오 바로가기 (첫 화면 바로 아래) ---------- */

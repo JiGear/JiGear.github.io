@@ -200,6 +200,15 @@ button.btn { font-family: inherit; line-height: 1; }
 .timeline__main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .timeline__org { font-weight: 600; font-size: 15px; }
 .timeline__note { font-size: 14px; color: var(--muted-foreground); }
+.hero__label { font-size: 18px; font-weight: 600; margin-top: 44px; }
+.hero__label + .timeline { margin-top: 12px; }
+.timeline__did { flex-basis: 100%; list-style: disc; padding-left: 18px; margin: 4px 0 2px; font-size: 14px; line-height: 1.75; }
+.timeline__did li::marker { color: var(--muted-foreground); }
+.tool__name { font-weight: 600; font-size: 14px; }
+.tool__use { font-size: 14px; }
+.tool__proof { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 4px; font-size: 13px; }
+.tool__proof a { color: var(--muted-foreground); text-decoration: underline; text-underline-offset: 3px; }
+.tool__proof a:hover { color: var(--foreground); }
 
 /* ---------- 섹션 ---------- */
 .section { padding: 64px 0 0; }
