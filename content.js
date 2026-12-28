@@ -36,7 +36,7 @@ window.CONTENT = {
     // 링크는 필요한 만큼 추가/삭제
     links: [
       { label: "대표 포트폴리오 · Be a Boss", url: "https://jigear.github.io/docs/be-a-boss.pdf", primary: true },
-      { label: "자기소개 PDF", url: "https://drive.google.com/file/d/104KmbUJs-jhNk161RAQKuLCys9VO66PB/view" },
+      { label: "자기소개서", url: "https://jigear.github.io/docs/self-introduction.pdf" },
       { label: "포트폴리오 드라이브", url: "https://drive.google.com/drive/folders/1hO8KYDuwGt16Fxy_00vRGnAI9WNi_qmj" }
     ]
   },
