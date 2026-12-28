@@ -182,6 +182,14 @@
     $("design-section").hidden = true;
   }
 
+  /* 게임 경험 */
+  if (C.games && C.games.length) {
+    $("games").innerHTML = `<p class="games__intro">${esc(C.gamesIntro)}</p><h3 class="games__title">대표 게임</h3><div class="timeline games">${C.games.map(g => `
+      <div class="timeline__row"><div class="tool__name">${esc(g.genre)}</div><ul class="timeline__did">${g.list.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div>`;
+  } else {
+    $("games-section").hidden = true;
+  }
+
   /* 마무리 */
   $("closing").innerHTML = `
     ${(C.closing && C.closing.lines || []).map(l => `<p>${nl(l)}</p>`).join("")}
