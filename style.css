@@ -276,6 +276,12 @@ button.btn { font-family: inherit; line-height: 1; }
 .project__duties li:only-child::before { content: none; }
 .project__main { margin-top: 18px; border-top: 1px solid var(--border); }
 
+/* 경력 항목 묶음 */
+.work-group { margin-top: 22px; }
+.work-group + .work-group { margin-top: 32px; }
+.work-group__title { margin: 0; padding-bottom: 10px; border-bottom: 1px solid var(--foreground); font-size: 17px; font-weight: 700; letter-spacing: -.01em; }
+.work--flat { padding: 14px 0; }
+
 /* Accordion (shadcn) */
 .work { border-bottom: 1px solid var(--border); }
 .work summary { list-style: none; cursor: pointer; padding: 14px 0; display: grid; grid-template-columns: 1fr 16px; gap: 12px; align-items: start; }

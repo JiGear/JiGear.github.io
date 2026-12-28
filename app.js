@@ -90,7 +90,11 @@
       <div class="sub__body">${x.lead ? `<p class="work__lead">${nl(x.lead)}</p>` : ""}${list(x.points, "work__points")}</div>
     </details>`;
 
-  const work = (w) => `
+  const work = (w) => !(w.lead || (w.points || []).length || (w.subs || []).length || w.lesson) ? `
+    <div class="work work--flat">
+      <div class="work__title">${esc(w.title)}</div>
+      ${w.slogan ? `<div class="work__slogan">${esc(w.slogan)}</div>` : ""}
+    </div>` : `
     <details class="work">
       <summary>
         <div>
@@ -107,6 +111,11 @@
       </div>
     </details>`;
 
+  /* 경력 항목을 큰 제목 두 개로 묶기 */
+  const workGroups = (ws) => [["게임 기획", ws.filter(w => !w.etc)], ["기타 · 프로세스와 협업", ws.filter(w => w.etc)]]
+    .filter(([, g]) => g.length)
+    .map(([t, g]) => `<div class="work-group"><h5 class="work-group__title">${t}</h5>${g.map(work).join("")}</div>`).join("");
+
   const project = (pj) => `
     <article class="project card">
       <div class="project__top ${pj.image ? "has-img" : ""}">
@@ -118,7 +127,7 @@
         </div>
         ${pj.image ? `<div class="project__img ${/logo/.test(pj.image) ? "project__img--contain" : ""}"><img src="${esc(pj.image)}" alt="${esc(pj.imageAlt || pj.name)}" loading="lazy"></div>` : ""}
       </div>
-      <div class="project__main">${(pj.works || []).map(work).join("")}</div>
+      <div class="project__main">${workGroups(pj.works || [])}</div>
     </article>`;
 
   $("careers").innerHTML = (C.careers || []).map(c => `
