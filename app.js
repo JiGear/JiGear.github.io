@@ -184,8 +184,9 @@
 
   /* 게임 경험 */
   if (C.games && C.games.length) {
-    $("games").innerHTML = `<p class="games__intro">${esc(C.gamesIntro)}</p><h3 class="games__title">대표 게임</h3><div class="timeline games">${C.games.map(g => `
-      <div class="timeline__row"><div class="tool__name">${esc(g.genre)}</div><ul class="timeline__did">${g.list.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div>`;
+    $("games").innerHTML = `<h3 class="games__title">최근 플레이한 게임</h3><div class="games__cards">${(C.gamesRecent || []).map(g => `
+      <figure class="gcard"><img src="${esc(g.image)}" alt="${esc(g.name)}" width="640" height="360" loading="lazy"><figcaption><span class="gcard__name">${esc(g.name)}</span><span class="gcard__note">${esc(g.genre)}</span><span class="gcard__note">${esc(g.note)}</span></figcaption></figure>`).join("")}</div><h3 class="games__title">그 외 플레이한 게임</h3><div class="timeline games">${C.games.map(g => `
+      <div class="timeline__row"><div class="tool__name">${esc(g.genre)}</div><div class="tool__use">${g.list.map(esc).join(", ")}</div></div>`).join("")}</div>`;
   } else {
     $("games-section").hidden = true;
   }

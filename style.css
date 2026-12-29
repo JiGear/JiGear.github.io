@@ -205,9 +205,14 @@ button.btn { font-family: inherit; line-height: 1; }
 .timeline__did { flex-basis: 100%; list-style: disc; padding-left: 18px; margin: 4px 0 2px; font-size: 14px; line-height: 1.75; }
 .timeline__did li::marker { color: var(--muted-foreground); }
 .games { margin-top: 0; border-top: 0; }
-.games__intro { margin: 0 0 28px; line-height: 1.75; max-width: 640px; word-break: keep-all; }
 .games__title { margin: 0 0 4px; font-size: 1rem; }
-.games .timeline__did { margin: 0; }
+.games__cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 12px 0 36px; }
+.gcard { margin: 0; break-inside: avoid; }
+.gcard img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--border); border-radius: var(--radius); }
+.gcard figcaption { margin-top: 10px; }
+.gcard__name { display: block; font-weight: 600; font-size: 14px; word-break: keep-all; }
+.gcard__note { display: block; margin-top: 2px; font-size: 13px; color: var(--muted-foreground); }
+@media (max-width: 520px) { .games__cards { grid-template-columns: 1fr; gap: 20px; } }
 .tool__name { font-weight: 600; font-size: 14px; }
 .tool__use { font-size: 14px; }
 .tool__proof { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 4px; font-size: 13px; }
