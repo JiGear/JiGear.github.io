@@ -77,7 +77,7 @@ window.CONTENT = {
     },
     {
       title: "집중의 맹수 '아르그린'",
-      sub: "보스 전투 기획서 · 18쪽",
+      sub: "보스 전투 기획서 · 21쪽",
       keywords: ["보스 전투", "부위 강화", "BT 설계"],
       links: [
         { label: "PDF", url: "https://jigear.github.io/docs/argreen.pdf#page=1" }
