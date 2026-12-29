@@ -69,7 +69,7 @@ window.CONTENT = {
     {
       title: "Be a Boss",
       mark: "대표 포트폴리오", // 제목 옆 흰 뱃지. 없애려면 이 줄을 지웁니다.
-      sub: "게임 개발 일지 · 31쪽",
+      sub: "게임 개발 일지 · 30쪽",
       keywords: ["출격과 던전 설계", "군단 소환 설계", "타격감과 클래스별 행동"],
       links: [
         { label: "개발 일지 PDF", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=1" }
