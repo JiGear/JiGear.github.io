@@ -29,7 +29,6 @@
 - 포트폴리오 바로가기 → `portfolioLinks` (제목, 한 줄 설명, 키워드, 링크 버튼)
 - 회사별 작업 항목 → `careers[...].projects[...].works` (항목 하나가 `{ title, slogan, lead, points, lesson }`)
 - 한 항목 안에 소항목을 더 두려면 `subs: [ { title, slogan, points } ]` (Voyager 전투 시스템 참고)
-- 인생 목표 한 줄 → `principles.goal.title`
 - 개인 프로젝트 → `personal`
 - 제목 붙은 소단락 → `blocks: [ { label, items } ]`. 문장 안 `**굵게**` 사용 가능
 - 버튼 여러 개 → `links: [ { label, url } ]`
