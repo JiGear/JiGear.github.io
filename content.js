@@ -54,7 +54,7 @@ window.CONTENT = {
   /* ---------- 작업 스킬 (경력 요약 바로 아래). 도구와 그 도구로 한 일만 적습니다 ---------- */
   tools: [
     { name: "Unreal Engine 5", use: "VOYAGER에서 보스 행동을 Behavior Tree로 세팅하고, 반복 플레이로 체감을 조율",
-      proof: [{ label: "Behavior Tree 설계 · 아르그린 15쪽", url: "https://jigear.github.io/docs/argreen.pdf#page=15" }] },
+      proof: [{ label: "Behavior Tree 설계 · 아르그린 18쪽", url: "https://jigear.github.io/docs/argreen.pdf#page=1" }] },
     { name: "Unity 6", use: "적이 거리·체력·동료를 보고 행동을 고르게 설계하고, 플레이하며 수정",
       proof: [{ label: "클래스별 행동 · Be a Boss 23쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=1" }] },
     { name: "Excel · Google 시트", use: "스킬 피해와 효율을 수식으로 검증하고, 능력치와 전투 규칙을 표로 정의",
@@ -80,7 +80,7 @@ window.CONTENT = {
       sub: "보스 전투 기획서 · 18쪽",
       keywords: ["보스 전투", "부위 강화", "BT 설계"],
       links: [
-        { label: "PDF", url: "https://jigear.github.io/docs/argreen.pdf" }
+        { label: "PDF", url: "https://jigear.github.io/docs/argreen.pdf#page=1" }
       ]
     },
     {
