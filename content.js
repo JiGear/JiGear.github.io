@@ -304,7 +304,7 @@ window.CONTENT = {
       thumb: "assets/be-a-boss-title.jpg",
       thumbAlt: "Be a Boss 대표 그림",
       // video: 카드 안 소개 영상. 누르면 재생됩니다. 빼려면 이 줄을 지웁니다.
-      video: { src: "assets/be-a-boss-intro.mp4", poster: "assets/be-a-boss-intro.jpg", label: "Be a Boss 소개 영상" },
+      video: { src: "assets/be-a-boss-intro.mp4?v=15", poster: "assets/be-a-boss-intro.jpg", label: "Be a Boss 소개 영상" },
       slogan: "남의 던전을 털어, 내 던전을 키운다.",
       lead: "출격할 때는 언데드 군단을 이끌고 다른 던전을 공략합니다. 돌아오면 전리품으로 내 던전을 만들고, 마지막 방에서 보스로 직접 용사를 상대합니다.",
       points: [
