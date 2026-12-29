@@ -35,7 +35,7 @@ window.CONTENT = {
     stats: [],
     // 링크는 필요한 만큼 추가/삭제
     links: [
-      { label: "대표 포트폴리오 · Be a Boss", url: "https://jigear.github.io/docs/be-a-boss.pdf", primary: true },
+      { label: "대표 포트폴리오 · Be a Boss", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=1", primary: true },
       { label: "자기소개서", url: "https://jigear.github.io/docs/self-introduction.pdf" },
       { label: "포트폴리오 드라이브", url: "https://drive.google.com/drive/folders/1hO8KYDuwGt16Fxy_00vRGnAI9WNi_qmj" }
     ]
@@ -56,11 +56,11 @@ window.CONTENT = {
     { name: "Unreal Engine 5", use: "VOYAGER에서 보스 행동을 Behavior Tree로 세팅하고, 반복 플레이로 체감을 조율",
       proof: [{ label: "Behavior Tree 설계 · 아르그린 15쪽", url: "https://jigear.github.io/docs/argreen.pdf#page=15" }] },
     { name: "Unity 6", use: "적이 거리·체력·동료를 보고 행동을 고르게 설계하고, 플레이하며 수정",
-      proof: [{ label: "클래스별 행동 · Be a Boss 22쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=22" }] },
+      proof: [{ label: "클래스별 행동 · Be a Boss 23쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=1" }] },
     { name: "Excel · Google 시트", use: "스킬 피해와 효율을 수식으로 검증하고, 능력치와 전투 규칙을 표로 정의",
       proof: [{ label: "전투 검증 · 레나타", url: "https://docs.google.com/spreadsheets/d/15q8_woN2EcqzF4dQ7qeBu_snBtDfYMrm14K1-m-WWQM/edit?gid=150121501#gid=150121501" }, { label: "능력치 정의 · CloneCommander", url: "https://docs.google.com/spreadsheets/d/1AwAWNmZPzbs_AS8-BT2yNAVygNN7MRwh/edit?gid=1095580323#gid=1095580323" }] },
     { name: "Claude · ChatGPT", use: "자동화 파이프라인 설계. 배정·제작·검토를 AI별로 나누고 직접 플레이로 확인",
-      proof: [{ label: "AI와 일하는 방식 · Be a Boss 30쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=30" }] }
+      proof: [{ label: "AI와 일하는 방식 · Be a Boss 30쪽", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=1" }] }
   ],
 
   /* ---------- 포트폴리오 바로가기 (첫 화면 바로 아래) ---------- */
@@ -72,7 +72,7 @@ window.CONTENT = {
       sub: "게임 개발 일지 · 31쪽",
       keywords: ["출격과 던전 설계", "군단 소환 설계", "타격감과 클래스별 행동"],
       links: [
-        { label: "개발 일지 PDF", url: "https://jigear.github.io/docs/be-a-boss.pdf" }
+        { label: "개발 일지 PDF", url: "https://jigear.github.io/docs/be-a-boss.pdf#page=1" }
       ]
     },
     {
