@@ -158,6 +158,7 @@
         ${pp.thumb ? `<div class="personal__thumb"><img src="${esc(pp.thumb)}" alt="${esc(pp.thumbAlt || pp.name)}" loading="lazy"></div>` : ""}
       </div>
       ${pp.image ? `<div class="personal__img"><img src="${esc(pp.image)}" alt="${esc(pp.imageAlt || pp.name)}" loading="lazy"></div>` : ""}
+      ${pp.video ? `<div class="personal__video"><video playsinline preload="metadata" src="${esc(pp.video.src)}" poster="${esc(pp.video.poster)}" aria-label="${esc(pp.video.label)}"></video><button type="button" class="personal__play" aria-label="${esc(pp.video.label)} 재생"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div>` : ""}
       ${pp.slogan ? `<p class="personal__slogan">${esc(pp.slogan)}</p>` : ""}
       ${pp.lead ? `<p class="personal__lead">${nl(pp.lead)}</p>` : ""}
       ${pp.points && pp.points.length ? `<ul class="personal__points">${pp.points.map(x => `<li>${rich(x)}</li>`).join("")}</ul>` : ""}
@@ -174,6 +175,14 @@
   };
 
   $("personal").innerHTML = (C.personal || []).map(pcard).join("");
+
+  /* 소개 영상: 가운데 재생 버튼은 재생이 시작되면 사라집니다 */
+  document.querySelectorAll(".personal__video").forEach((box) => {
+    const video = box.querySelector("video");
+    const play = box.querySelector(".personal__play");
+    play.addEventListener("click", () => { video.controls = true; video.play().catch(() => {}); video.focus(); });
+    video.addEventListener("play", () => { play.hidden = true; });
+  });
 
   const designWrap = $("design-portfolio");
   if (designWrap && C.designPortfolio && C.designPortfolio.length) {

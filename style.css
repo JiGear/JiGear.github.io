@@ -334,6 +334,12 @@ button.btn { font-family: inherit; line-height: 1; }
 .personal__tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .personal__genre { font-size: 13.5px; color: var(--muted-foreground); margin-top: 10px; }
 .personal__img { margin-top: 14px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: var(--muted); }
+.personal__video { position: relative; margin-top: 16px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: #000; aspect-ratio: 16 / 9; }
+.personal__video video { width: 100%; height: 100%; display: block; }
+.personal__play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 64px; height: 64px; padding: 0; border: 0; border-radius: 999px; background: rgba(9, 9, 11, .72); color: #FAFAFA; cursor: pointer; display: grid; place-items: center; }
+.personal__play:hover { background: rgba(9, 9, 11, .9); }
+.personal__play svg { width: 30px; height: 30px; margin-left: 3px; }
+@media (max-width: 520px) { .personal__play { width: 48px; height: 48px; } .personal__play svg { width: 24px; height: 24px; } }
 .personal__slogan { font-size: 15px; font-weight: 500; letter-spacing: -.01em; margin-top: 16px; padding-left: 12px; border-left: 2px solid var(--foreground); }
 .personal__lead { margin-top: 12px; font-size: 14px; max-width: 46em; }
 .personal__points { margin-top: 10px; font-size: 13.5px; color: var(--muted-foreground); }
@@ -382,7 +388,7 @@ button.btn { font-family: inherit; line-height: 1; }
   body { font-size: 12.5px; line-height: 1.6; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .wrap { max-width: none; padding: 0; }
 
-  .nav, .toast, .chev, [data-copy] { display: none !important; }
+  .nav, .toast, .chev, .personal__video, [data-copy] { display: none !important; }
   .print-only { display: inline-flex !important; }
 
   .hero { padding: 0 0 20px; }
