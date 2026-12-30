@@ -52,6 +52,9 @@
       <div class="stat"><div class="stat__value">${esc(s.value)}</div><div class="stat__label">${esc(s.label)}</div></div>`).join("")}</div>` : ""}
     <h2 class="hero__label">경력</h2>
     ${timeline(C.timeline || [])}
+    `;
+
+  $("tools").innerHTML = `
     ${(C.tools || []).length ? `<h2 class="hero__label">작업 스킬</h2>
     <div class="timeline">${C.tools.map(t => `
       <div class="timeline__row"><div class="tool__name">${esc(t.name)}</div><div class="tool__use">${esc(t.use)}${(t.proof || []).length ? `<div class="tool__proof">${t.proof.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("")}</div>` : ""}</div></div>`).join("")}

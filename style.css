@@ -230,6 +230,7 @@ button.btn { font-family: inherit; line-height: 1; }
 
 /* ---------- 포트폴리오 바로가기 ---------- */
 .section--links { padding-top: 8px; }
+@media screen { .hero { padding-bottom: 24px; } #careers-section { padding-top: 24px; } #tools-section { padding-top: 0; } }
 .plinks { border-top: 1px solid var(--border); }
 .plink { display: grid; grid-template-columns: 1fr auto; gap: 10px 20px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--border); }
 .plink__title { font-weight: 600; font-size: 15px; letter-spacing: -.01em; }
