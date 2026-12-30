@@ -43,13 +43,13 @@ window.CONTENT = {
 
   /* ---------- 경력 요약 (첫 화면 타임라인) ---------- */
   timeline: [
-    { period: "2023.12 – 2025.02", org: "Gamfs N", note: "Brown Dust 2 · 전투 기획",
+    { careerId: "gamfsn", period: "2023.12 – 2025.02", org: "Gamfs N", note: "Brown Dust 2 · 전투 기획",
       did: ["보스 레이드 '마물추적자' 설계", "신규 캐릭터·코스튬 설계와 출시 전 밸런싱", "스토리·챌린지 전투 스테이지, 성장 시스템 기획"] },
-    { period: "2025.09 – 2026.03", org: "VOYAGER.INC", note: "Youkai / Iron & Incense · 몬스터·시스템 기획",
+    { careerId: "voyager", period: "2025.09 – 2026.03", org: "VOYAGER.INC", note: "Youkai / Iron & Incense · 몬스터·시스템 기획",
       did: ["데모 메인 보스·중보스 설계", "QTE·그로기 전투 시스템 설계", "몬스터 설계와 배리에이션 정책 기획"] }
   ],
 
-  /* ---------- 기타 (첫 화면 타임라인) ---------- */
+  /* ---------- 기타 기존 요약 (표시하지 않음; personal 참고) ---------- */
   otherTimeline: [
     { period: "2026.08 – 진행 중", org: "개인 프로젝트", note: "Be a Boss · 1인 개발",
       did: ["출격·군단 소환·던전 설계 시스템 기획", "타격감과 클래스별 적 행동 설계", "직접 플레이하며 의도와 다른 점 수정"] }
