@@ -20,6 +20,14 @@
 
   /* 히어로 */
   const p = C.profile;
+  const timeline = (items) => `
+    <div class="timeline">
+      ${items.map(t => `
+        <div class="timeline__row">
+          <div class="timeline__period">${esc(t.period)}</div>
+          <div class="timeline__main"><span class="timeline__org">${esc(t.org)}</span><span class="timeline__note">${esc(t.note)}</span>${(t.did || []).length ? `<ul class="timeline__did">${t.did.map(d => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}</div>
+        </div>`).join("")}
+    </div>`;
   $("hero").innerHTML = `
     <div class="hero__ident">
       <div class="avatar ${p.avatar ? "avatar--photo" : ""}">${p.avatar
@@ -43,13 +51,8 @@
     ${p.stats && p.stats.length ? `<div class="stats">${p.stats.map(s => `
       <div class="stat"><div class="stat__value">${esc(s.value)}</div><div class="stat__label">${esc(s.label)}</div></div>`).join("")}</div>` : ""}
     <h2 class="hero__label">경력</h2>
-    <div class="timeline">
-      ${(C.timeline || []).map(t => `
-        <div class="timeline__row">
-          <div class="timeline__period">${esc(t.period)}</div>
-          <div class="timeline__main"><span class="timeline__org">${esc(t.org)}</span><span class="timeline__note">${esc(t.note)}</span>${(t.did || []).length ? `<ul class="timeline__did">${t.did.map(d => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}</div>
-        </div>`).join("")}
-    </div>
+    ${timeline(C.timeline || [])}
+    ${(C.otherTimeline || []).length ? `<h2 class="hero__label">기타</h2>${timeline(C.otherTimeline)}` : ""}
     ${(C.tools || []).length ? `<h2 class="hero__label">작업 스킬</h2>
     <div class="timeline">${C.tools.map(t => `
       <div class="timeline__row"><div class="tool__name">${esc(t.name)}</div><div class="tool__use">${esc(t.use)}${(t.proof || []).length ? `<div class="tool__proof">${t.proof.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("")}</div>` : ""}</div></div>`).join("")}
